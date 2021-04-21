@@ -1,0 +1,8 @@
+Il faut remonter à 2015 et à une séance de questions / réponses avec le public pour découvrir les raisons qui ont poussé Jason Citron à opter pour Discord. Hélas pour celles et ceux qui espéraient une symbolique un peu particulière ou une anecdotique amusante, c’est le pragmatisme qui a parlé lorsqu’il a fallu arrêter un choix. Dans le verbatim de cet échange, accessible sur Medium, le fondateur explique que le nom était plaisant à l’oreille, mais aussi et surtout, disponible et simple.
+
+
+« Nous avons choisi ce nom parce qu’en fin de compte, il sonne bien et a un rapport avec la conversation. Nous avions un tas de noms que nous avons fait circuler, mais choisir un nom pour un produit est un processus compliqué. Vous voulez un nom facile à dire, à épeler, à retenir, en rapport avec la fonction du produit, disponible pour un dépôt de marque, et doté d’un site web que vous pouvez obtenir. Il y a beaucoup de choses à prendre en compte et nous avons eu plusieurs candidats différents », raconte Jason Citron.
+
+« Discord répondait à tous les critères que nous avions et nous sommes tombés amoureux du nom », ajoute-t-il. Un autre membre de l’équipe ajoute que le nom du logiciel fait aussi écho à la mésentente qui peut surgir à cause d’un défaut de communication : « La discorde dans la communauté des joueurs est le problème que nous essayons de résoudre avec ce produit ». En se parlant de vive voix, on transmet bien plus et bien plus vite qu’à l’écrit. Et en multijoueur, le temps est une donnée décisive.
+
+**Article mis en ligne par KAIREA**
