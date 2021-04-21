@@ -1,12 +1,3 @@
-# 21.04.2021
+**Nouveauté**
 
-**Support :** _[clique ici](https://discord.gg/ZEGUq4y2wh)_
-
-**Site du bot :** _[clique ici](https://www.kaireabot.tk/)_
-
-# En partenariat avec botty
-
-**Serveur support de botty :** **_[clique ici !](https://discord.gg/YFu5eRPRGP)_**
-
-> _La wiki sera actualisé tous les jours_
-
+> *Desormais, chaque jour nous vous proposerons une histoire sur le bot et sur discord.*
