@@ -1,1 +1,1 @@
-Coucou
+Bienvenu sur **la wiki** de kairea, retrouvé l'actualité récente.
