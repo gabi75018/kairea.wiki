@@ -1,1 +1,1 @@
-Bienvenu sur **la wiki** de kairea, retrouvé l'actualité récente.
+Bienvenu sur **la wiki** de kairea. **Retrouvez une histoire par _jour_**.
